@@ -1,0 +1,59 @@
+
+
+.maindiv{
+   background-color: rgb(42, 145, 214);
+   padding: 70px;
+   margin: 30px;
+   border-radius: 50px;
+   justify-content: center;
+   text-align: center;
+}
+.flex1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.flex2{
+    display: flex; 
+    text-align: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.flex3{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+     gap: 80px;
+}
+
+.flex4{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+     gap: 50px;
+}
+
+input{
+    padding: 8px;
+    border-radius: 20px;
+}
+select{
+    padding: 3px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    background-color: lightgray;
+    padding: 10px 20px;
+    border-radius: 5px;
+
+}
+
+a:hover{
+    background-color: green;
+    color: white;
+}
